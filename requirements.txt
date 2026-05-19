@@ -1,0 +1,5 @@
+firecrawl-py
+openai
+openpyxl
+reportlab
+python-dotenv
